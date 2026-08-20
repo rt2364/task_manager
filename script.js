@@ -172,6 +172,8 @@ function toggleTask(index){
 }
 
 function deleteTask(index){
+    if(!confirm("Delete this task?"))
+        return;
 
     tasks.splice(index,1);
 
