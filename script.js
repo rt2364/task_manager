@@ -109,6 +109,11 @@ function renderTasks(){
         else
             badgeClass="low";
 
+        function escapeHTML(str){
+            const div = document.createElement("div");
+            div.textContent = str;
+            return div.innerHTML;
+         }
         const li =
         document.createElement("li");
 
@@ -119,7 +124,7 @@ function renderTasks(){
 
         <div class="task-info">
 
-            <h3>${task.text}</h3>
+            <h3>${escapeHTML(task.text)}</h3>
 
             <p>
             <span class="badge ${badgeClass}">
