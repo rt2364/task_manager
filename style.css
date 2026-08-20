@@ -207,7 +207,10 @@ li:hover{
     background:#333;
     color:white;
 }
-
+.dark .header button{
+    background:#444;
+    color:white;
+}
 .dark button{
     background:#444;
     color:white;
